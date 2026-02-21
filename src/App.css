@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background-color: #f6f1eb;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.quote-box {
+  text-align: center;
+  background: #fdfaf6;
+  padding: 60px 80px;
+  border-radius: 12px;
+  max-width: 700px;
+}
+
+.quote-mark {
+  font-size: 50px;
+  color: #c29b6c;
+}
+
+.quote-text {
+  font-size: 28px;
+  font-style: italic;
+  color: #333;
+  margin: 20px 0;
+}
+
+.quote-author {
+  color: #9c7c55;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+button {
+  background-color: #b5742a;
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #9a5f20;
+}
